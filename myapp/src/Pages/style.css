@@ -1,0 +1,617 @@
+body {
+    margin: 0;
+    padding: 0;
+    /* font-family: "Cormorant", serif; */
+    background-color: #F2F2EE;
+}
+
+* {
+    font-family: "Cormorant", serif;
+}
+
+
+.page {
+    display: flex;
+    flex-direction: column;
+    width: 1200px;
+    margin-left: 360px;
+    margin-right: 360px;
+}
+
+.menu {
+    list-style-type: none;
+    padding: 0;
+    margin-right: 0px;
+}
+
+.menu li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.menu li:last-child {
+    margin-right: 0;
+
+}
+
+.link {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #172510;
+
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    margin-top: 28px;
+    width: 1200px;
+}
+
+.logo {
+    padding-left: 340px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    text-align: left;
+    padding-right: 443px;
+
+}
+
+
+.logoAdv {
+font-size: 20px;
+font-weight: 600;
+line-height: 30px;
+text-align: left;
+
+}
+
+.icons img {
+    margin-left: 16px;
+    margin-right: 0px;
+}
+
+.banner {
+    position: relative;
+    display: inline-block;
+    margin-top: 205px;
+}
+
+.textOverlay {
+    position: absolute;
+    top: 285px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #F2F2EE;
+    white-space: nowrap;
+    padding: 28px;
+}
+
+.motto {
+   
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19.38px;
+    text-align: center;
+    
+}
+
+.mottoh1 {
+    font-size: 70px;
+}
+
+
+.incepeAventura {
+    background-color: #F2F2EE;
+    font-weight: 600;
+    width: 181px;
+    height: 31px;
+    border-radius: 20px;
+    color: #172510;
+    border: none;
+    cursor: pointer;
+}
+
+.newsletter {
+    position: relative;
+    display: inline-block;
+    margin-top: 100px;
+}
+.news{
+
+font-size: 16px;
+font-weight: 700;
+line-height: 19.38px;
+text-align: left;
+
+}
+.textNews {
+    position: absolute;
+    top: 148px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #F2F2EE;
+    white-space: wrap;
+    padding: 28px;
+}
+
+#newsletterHead {
+    white-space: nowrap;
+    font-size: 40px;
+}
+
+#form-field-email {
+    background-color: rgba(242, 242, 238, 0.3);
+    width: 304px;
+    height: 32px;
+    border-radius: 5px;
+    color: #F2F2EE;
+    border: none;
+    cursor: pointer;
+}
+
+#form-field-email::placeholder {
+    color: #F2F2EE;
+    padding-left: 7.5px;
+}
+
+
+.socials {
+    display: flex;
+    align-items: center;
+    margin-left: 215px;
+}
+
+.socials img {
+    margin-right: 10px;
+    padding-right: 10px;
+
+}
+
+.destHeader {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 40px;
+    text-align: left;
+    color: #172510;
+    margin-top: 100px;
+    margin-bottom: 36px;
+}
+
+.filterSect1 {
+    text-align: left;
+    margin-left: 136px;
+}
+
+.filterSlot {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 20px;
+    /* background-color: rgb(23, 37, 16,0.1); */
+}
+
+.destinatieSlot {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 129px;
+}
+
+.chInSlot {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 41px;
+}
+
+.chOutSlot {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 27px;
+}
+
+.datePick{
+margin-top: 10px;
+}
+
+.filterPictogram {
+
+    padding-right: 5px;
+}
+
+.filterChoose {
+    margin-bottom: 5px;
+    color: #172510;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19.38px;
+    text-align: left;
+
+}
+
+.filterAlt {
+    margin-left: 22px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.22px;
+    text-align: left;
+    color: #000000;
+}
+
+.filtBack {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 190px;
+    padding-left: 10px;
+    padding-top: 10px;
+    background-color: rgb(23, 37, 16, 0.1);
+    border-radius: 5px;
+    margin-bottom: 74px;
+}
+
+.filtre {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.filterSect2 {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.filterSlot2 {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 23px;
+}
+
+.filter2Name {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+
+}
+
+.filter2NumeOption {
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.502);
+
+}
+
+.Option {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    margin-top: 20px;
+
+}
+
+.filtButton {
+    width: 194px;
+    margin-top: 20px;
+    background-color: #1725101A;
+    border-radius: 20px;
+    padding-left: 15px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    margin-top: 131px;
+    width: 1217px;
+    justify-content: left;
+    margin-bottom: 25px;
+}
+
+.menuFooter {
+    list-style-type: none;
+    padding: 0;
+    margin-right: 0px;
+}
+
+.menuFooter li {
+    display: inline-block;
+    margin-right: 36px;
+}
+
+
+.logoFooter {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    text-align: left;
+    color: #172510;
+    /* margin-left: 335px; */
+}
+
+.logoCredits {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    text-align: left;
+    color: #172510;
+    margin-left: -47px;
+}
+
+.logoAndCreditsFoot {
+    margin-left: 288px;
+}
+
+.oferta {
+    display: flex;
+    align-items: center;
+    width: 1200px;
+    background-color: rgb(23, 37, 16, 0.05);
+    margin-top: 100px;
+}
+
+/* .hotelPic {} */
+
+.hotelName {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.heart {
+    /* margin-left: 115px; */
+    float: right;
+}
+
+.row {
+    margin-top: 25px;
+}
+
+.dropDownDist {
+    float: right;
+}
+
+.dropDownReview {
+    float: right;
+}
+
+.distanta {
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    color: rgb(0, 0, 0, 0.5);
+}
+
+.reviews {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    color: rgb(0, 0, 0, 0.5);
+
+}
+
+.secndSect {
+    width: 253px;
+    margin-left: 75px;
+}
+
+.reviewHotel {
+    margin-left: 31px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    color: rgb(0, 0, 0, 0.5);
+
+}
+
+
+.thirdSect {
+    width: 422px;
+    margin-left: 146px;
+}
+
+.seeOffer {
+    background-color: rgb(23, 37, 16, 0.04);
+    width: 370px;
+    padding-top: 85px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+
+}
+
+.pretText {
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    margin-left: 30px;
+}
+
+.pret {
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    margin-left: 23px;
+}
+
+.priceButton {
+    margin-left: 75px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    color: #F2F2EE;
+    background-color: #172510;
+    border-radius: 8px;
+    padding-left: 15px;
+    padding-right: 60px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: none;
+}
+
+.contactHeader {
+    color: #172510;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 40px;
+    text-align: left;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+
+.mesajContact {
+    position: relative;
+    
+}
+
+.backContact {
+    margin-bottom: 100px;
+}   
+
+.textContact {
+    position: absolute;
+    color: #F2F2EE;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 30px;
+    text-align: left;
+    z-index: 1;
+   top: 154px;
+   left: 74px;
+    
+}
+
+.nrPhoneContact {
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    color: #000000;
+}
+
+.PhContact {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.22px;
+    text-align: left;
+    color: #000000;
+}
+
+.emailContact {
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.22px;
+    text-align: left;
+    color: #000000;
+}
+
+.mailContact {
+
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.22px;
+    text-align: left;
+    color: #000000;
+
+}
+
+.PhoneContact{
+margin-bottom: 5px;
+}
+
+.Register{
+margin-top: 230px;
+background-color:rgb(10, 9, 9,0.7);
+width: 542px;
+height: 642px;
+margin-left: 335px;
+border-radius: 20px;
+
+
+}
+.RegHead{
+    color: #F2F2EE;
+   font-size: 30px;
+font-weight: 600;
+line-height: 30px;
+text-align: left;
+margin-top: 101px;
+margin-left: 119px;
+
+
+}
+.RegTitle{
+color: rgb(242, 242, 238,0.8);
+font-size: 16px;
+font-weight: 400;
+line-height: 19.38px;
+text-align: left;
+
+}
+.RegForgot{
+color: rgb(242, 242, 238,0.8);
+font-size: 16px;
+font-weight: 400;
+line-height: 19.38px;
+text-align: left;
+margin-top: 26px;
+margin-left: 119px;
+}
+.RegTipe{
+    margin-top: 26px;
+    margin-left: 119px;
+}
+
+.form-field{
+width: 304px;
+height: 32px;
+color:rgb(242, 242, 238,1);
+box-shadow: 12px 8px 20px 0px rgb(23, 37, 16,0.3);
+border-radius: 5px;
+background-color: rgb(242, 242, 238,0.3); ;
+
+}
+
+.RegButton{
+    margin-left: 119px;
+    margin-top: 43px;
+    /* box-shadow: 12px 8px 20px 0px #17251080; */
+    background: rgb(242, 242, 238,0.8);
+    border-radius: 15px;
+    width: 304px;
+height: 40px;
+
+}
+.RegFrgt{
+    text-decoration: none;
+    color: rgb(242, 242, 238,0.8);
+font-size: 16px;
+font-weight: 700;
+line-height: 19.38px;
+text-align: left;
+margin-top: 26px;
+
+}
+
+
