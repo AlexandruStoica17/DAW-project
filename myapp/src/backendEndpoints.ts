@@ -20,4 +20,18 @@ export namespace CarRoutes {
 export namespace OfferRoutes {
     export const FilterDest: string = `${serverURL}/Offer/GetByDest`;
     export const GetAll: string = `${serverURL}/Offer/GetAll`;
+    export const GetByOfferId: string = `${serverURL}/Offer/GetByOfferId`;
+    export const Update: string = `${serverURL}/Offer/Update`;
+    export const UpdateDates: string = `${serverURL}/Offer/UpdateDates`;
+    export const UpdateUnavailableDates: string = `${serverURL}/Offer/UpdateUnavailableDates`;
+    export const CheckUnavailableDates: string = `${serverURL}/Offer/CheckUnavailableDates`;
+    
 }
+export namespace ReservationRoutes {
+    export const GetById: string = `${serverURL}/Reservation/GetById`;
+    export const Insert: string = `${serverURL}/Reservation/Insert`;
+    export const Update: string = `${serverURL}/Reservation/Update`;
+   
+    
+}
+

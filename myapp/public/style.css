@@ -28,6 +28,15 @@ body {
     display: inline-block;
     margin-right: 20px;
 }
+.check{
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 20px;
+    margin-bottom: 20px;
+}
+
+
 
 .menu li:last-child {
     margin-right: 0;
@@ -200,7 +209,7 @@ text-align: left;
 .destinatieSlot {
     display: inline-block;
     vertical-align: top;
-    padding-right: 129px;
+    padding-right: 20px;
 }
 
 .chInSlot {
@@ -231,6 +240,8 @@ margin-top: 10px;
     font-weight: 400;
     line-height: 19.38px;
     text-align: left;
+    cursor: pointer;
+    /* display: ; */
 
 }
 
@@ -355,6 +366,7 @@ margin-top: 10px;
     width: 1200px;
     background-color: rgb(23, 37, 16, 0.05);
     margin-top: 100px;
+    margin-left: 50px;
 }
 
 /* .hotelPic {} */
@@ -429,6 +441,7 @@ margin-top: 10px;
     padding-top: 85px;
     padding-bottom: 20px;
     border-radius: 20px;
+    margin-left: 75px;
 
 }
 
@@ -604,4 +617,9 @@ height: 40px;
 }
 .RegFrgt{
     text-decoration: none;
+}
+
+.dateRange{
+    
+    margin-top: 5px;
 }

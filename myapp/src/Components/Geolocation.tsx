@@ -1,11 +1,15 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, ReactNode } from 'react';
 
 interface Location {
   lat: number | null;
   lon: number | null;
 }
 
-const GeolocationComponent= (): JSX.Element => {
+interface GeolocationProps {
+  children: ReactNode;
+}
+
+const GeolocationComponent: React.FC<GeolocationProps> = ({ children }) => {
   const [location, setLocation] = useState<Location>({ lat: null, lon: null });
 
   useEffect(() => {
@@ -28,7 +32,10 @@ const GeolocationComponent= (): JSX.Element => {
   return (
     <div>
       {location.lat !== null && location.lon !== null ? (
-        <p>Your location: Latitude: {location.lat}, Longitude: {location.lon}</p>
+        <>
+          <p>Your location: Latitude: {location.lat}, Longitude: {location.lon}</p>
+          {children}
+        </>
       ) : (
         <p>Locating...</p>
       )}

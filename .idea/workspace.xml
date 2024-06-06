@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="64638b97-d2f4-4a80-91e1-dcba03ddd90d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Controller/ReservationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/DTO/ReservationDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Model/Reservation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Resository/ReservationRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Service/ReservationServiceImplementation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Controller/OfferController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Controller/OfferController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/DTO/OfferDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/DTO/OfferDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Model/Offer.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Model/Offer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Resository/OfferRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Resository/OfferRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Service/OfferServiceImplementation.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Service/OfferServiceImplementation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Service/UserServiceImplementation.java" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/java/com/example/Backend/Service/UserServiceImplementation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/public/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/public/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/App.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Components/Geolocation.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Components/Geolocation.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Components/Router/router.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Components/Router/router.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Models/Offer.ts" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Models/Offer.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Pages/Autentificare.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Pages/Autentificare.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Pages/DestTurism.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Pages/DestTurism.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Pages/Footer.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Pages/Footer.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Pages/Header.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Pages/Header.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/Pages/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/Pages/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/backendEndpoints.ts" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/backendEndpoints.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2guAFUVDUpYk0JtGsKv15jNuePc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Legion/Desktop/DAW/Agentie2/Backend&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="64638b97-d2f4-4a80-91e1-dcba03ddd90d" name="Changes" comment="" />
+      <created>1716536984570</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1716536984570</updated>
+      <workItem from="1716536985717" duration="18000" />
+      <workItem from="1716983299097" duration="23000" />
+      <workItem from="1717422501891" duration="779000" />
+      <workItem from="1717507425435" duration="33000" />
+      <workItem from="1717623141962" duration="13000" />
+      <workItem from="1717672197333" duration="39000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

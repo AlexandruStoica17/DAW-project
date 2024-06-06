@@ -187,7 +187,7 @@ text-align: left;
 
 .filterSect1 {
     text-align: left;
-    margin-left: 136px;
+    margin-left: 20px;
 }
 
 .filterSlot {
@@ -200,7 +200,7 @@ text-align: left;
 .destinatieSlot {
     display: inline-block;
     vertical-align: top;
-    padding-right: 129px;
+    padding-right: 20px;
 }
 
 .chInSlot {
@@ -594,8 +594,8 @@ background-color: rgb(242, 242, 238,0.3); ;
 }
 
 .RegButton{
-    background-color: #f2f2ee; /* Culoarea inițială a butonului (culoarea inchisa a scrisului) */
-    color:#000000; /* Culoarea deschisa a textului */
+    background-color: #f2f2ee; 
+    color:#000000; 
     border: none;
     padding: 10px 20px;
     font-size: 16px;
@@ -604,8 +604,32 @@ background-color: rgb(242, 242, 238,0.3); ;
 }
 
 .RegButton:active {
-    background-color: #000000; /* Culoarea deschisa a butonului */
-    color:   #f2f2ee; /* Culoarea inchisa a textului */
+    background-color: #000000; 
+    color:   #f2f2ee; 
+}
+.priceButtonPage{
+    background-color: #000000; 
+    color:#f2f2ee; 
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-left: 75px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.95px;
+    text-align: left;
+    border-radius: 8px;
+    padding-left: 15px;
+    padding-right: 60px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: none;
+}
+.priceButtonPage:active{
+    background-color: #f2f2ee; 
+    color:   #000000; 
 }
 
 .success-message {

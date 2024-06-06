@@ -34,6 +34,6 @@ public class UserController {
     @PostMapping("/Login")
     public ResponseEntity Login(@RequestBody LoginDTO loginDTO){
         return ResponseEntity.status(HttpStatus.OK).body(userServiceImplementation.login(loginDTO));
-
-     }}
+     }
+}
 
