@@ -58,11 +58,11 @@ public class OfferServiceImplementation {
     public void updateUnavailableDates(Long id, List<LocalDateTime> dates) {
         Offer offer = offerRepository.findById(id).orElse(null);
         if (offer != null) {
-            // Convertim fiecare LocalDateTime în LocalDate
+
             List<LocalDate> localDates = dates.stream()
                     .map(LocalDateTime::toLocalDate)
                     .collect(Collectors.toList());
-            // Adaugăm datele noi la lista existentă de date indisponibile
+
             offer.getUnavailableDates().addAll(localDates);
             offerRepository.save(offer);
         }
@@ -79,6 +79,7 @@ public class OfferServiceImplementation {
         }
         return false; // Datele sunt disponibile
     }
+
 
 }
 

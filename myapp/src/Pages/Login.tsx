@@ -37,7 +37,7 @@ export const Login = (): JSX.Element => {
       .then((response: any) => {
         if (response.data != "") {
           console.log(response.data);
-          //   navigate(Pages.Home);
+          navigate(Pages.Home);
         }
       });
   };
